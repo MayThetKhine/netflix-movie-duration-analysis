@@ -53,6 +53,16 @@ A content team deciding whether to fund shorter films needs to know which one is
 - Each title has a single simplified genre, and release year differs from the date added to Netflix.
 - Regression shows association over time, not cause.
 
+## Dataset source
+
+`data/netflix_data.csv` comes from the DataCamp guided project "Investigating Netflix Movies".
+It contains 7,787 Netflix titles (movies and TV shows) with release year, duration, genre and country.
+
+## Requirements
+
+- Python 3.10 or newer
+- pandas, numpy, matplotlib, seaborn, scipy, statsmodels (versions in `requirements.txt`)
+
 ## How to run
 
 ```bash
